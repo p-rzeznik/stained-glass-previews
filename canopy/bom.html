@@ -10,7 +10,7 @@ Sizes are on the INNER glass surface, i.e. the mold. The gore drawing is true le
 
 Largest bulge of flat glass off the surface: 0.62 mm (piece G5); limit 1.0 mm.
 
-`mold-profile.svg` is the half profile at full size, for cutting the ribs of a form.
+Mold: `mold.pdf` (print at 100%) and `mold.dxf`. 12 half-ribs from 6 mm board, inner edge 13.1 mm from the axis, standing on a 404.0 mm bottom disc with a 90.0 mm top disc. `mold-profile.svg` is the bare half profile.
 
 All lengths in mm.
 
