@@ -23,11 +23,11 @@ Buy = bounding boxes of all pieces + 30% for cutting waste. A guide, not a nesti
 
 | Glass | Colour | Pieces | Glass area (cm²) | Buy at least (cm²) |
 |---|---|---:|---:|---:|
-| Pine | `#2f5d34` | 216 | 1118 | 1490 |
-| Claret | `#8e1c2c` | 72 | 540 | 714 |
-| Tangerine | `#d9772b` | 72 | 340 | 489 |
-| Fern | `#5c8a3a` | 60 | 335 | 464 |
-| Honey | `#f0b44c` | 48 | 205 | 322 |
+| Pine streaky | `#2f5d34` | 216 | 1118 | 1490 |
+| Claret opal | `#8e1c2c` | 72 | 540 | 714 |
+| Tangerine streaky | `#d9772b` | 72 | 340 | 489 |
+| Fern streaky | `#5c8a3a` | 60 | 335 | 464 |
+| Honey opal | `#f0b44c` | 48 | 205 | 322 |
 
 ## Copper foil
 
