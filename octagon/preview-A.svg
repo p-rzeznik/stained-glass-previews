@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="157.766mm" height="201.185mm" viewBox="0 0 157.766 201.185">
+<title>octagon - Tier A (cut 8 of each)</title>
+<rect x="0" y="0" width="157.766" height="201.185" fill="#ffffff"/>
+<path d="M 78.883,75.000 L 120.773,75.000 L 105.671,10.000 L 52.095,10.000 L 36.994,75.000 L 78.883,75.000 Z" fill="#e9dcc0" fill-rule="evenodd" stroke="#3b3b3b" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 36.994,75.000 L 21.892,140.000 L 45.000,140.000 L 78.883,75.000 L 36.994,75.000 Z" fill="#f2c14e" fill-rule="evenodd" stroke="#3b3b3b" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 45.000,140.000 L 78.883,191.185 L 78.883,191.185 L 112.766,140.000 L 78.883,75.000 L 45.000,140.000 Z" fill="#c0392b" fill-rule="evenodd" stroke="#3b3b3b" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 78.883,75.000 L 112.766,140.000 L 135.874,140.000 L 120.773,75.000 L 78.883,75.000 Z" fill="#f2c14e" fill-rule="evenodd" stroke="#3b3b3b" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 45.000,140.000 L 21.892,140.000 L 10.000,191.185 L 78.883,191.185 L 45.000,140.000 Z" fill="#2e7d5b" fill-rule="evenodd" stroke="#3b3b3b" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 78.883,191.185 L 147.766,191.185 L 135.874,140.000 L 112.766,140.000 L 78.883,191.185 Z" fill="#2e7d5b" fill-rule="evenodd" stroke="#3b3b3b" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
